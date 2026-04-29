@@ -14,7 +14,27 @@
 
 ---
 
+## 🧭 프로젝트 운영 철학
+
+Regula는 코드 저장소이면서 동시에 **장기 기억을 GitHub에 남기는 프로젝트**입니다. 모든 의미 있는 작업은 GitHub Issue로 의도와 범위를 먼저 기록하고, 오래 유지될 의사결정과 교훈은 Wiki에 남깁니다.
+
+```text
+No issue, no implementation.
+No ADR/wiki note, no durable architecture decision.
+No citation/audit check, no RA feature completion.
+```
+
+자세한 원칙은 [Project Philosophy](Project-Philosophy)를 참조하세요. 기준 이슈는 [Issue #1](https://github.com/holee9/ra-med-bot/issues/1)입니다.
+
+---
+
 ## 🗂️ Wiki 구조
+
+### [Project Philosophy](Project-Philosophy)
+프로젝트 장기 기억과 작업 시작 원칙
+- GitHub Issues = 작업 의도와 진행 이력
+- GitHub Wiki = ADR, Lessons Learned, 도메인/아키텍처 기억
+- README + `.codex/project-memory.md` = 신규 참여자/에이전트 진입점
 
 ### [Architecture Decisions](Architecture-Decisions/)
 아키텍처 의사결정 기록 (ADR)

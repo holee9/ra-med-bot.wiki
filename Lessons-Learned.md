@@ -23,6 +23,20 @@ Regula 개발 중 학습한 교훈입니다.
    - Phase 로드맵 시각화
    - Wiki + Issues 링크
 
+4. **운영 원칙은 여러 기억층에 반복 고정**
+   - README는 신규 참여자와 에이전트의 첫 진입점
+   - Issue #1은 프로젝트 철학과 작업 의도 보존의 기준점
+   - Wiki는 ADR/Lessons/도메인 지식을 위한 장기 기억
+   - `.codex/project-memory.md`는 Codex가 매 세션 빠르게 로드할 최소 컨텍스트
+
+### 반드시 유지할 원칙
+
+```text
+No issue, no implementation.
+No ADR/wiki note, no durable architecture decision.
+No citation/audit check, no RA feature completion.
+```
+
 ### 개선할 점
 
 1. **gh CLI PATH 문제**
