@@ -54,7 +54,7 @@ SPEC 문서 이력
 | **GitHub Repo** | https://github.com/holee9/ra-med-bot |
 | **Issues** | https://github.com/holee9/ra-med-bot/issues |
 | **Design Handoff** | `RA-bot-design/design_handoff_regula/README.md` |
-| **abyz-lab** | https://abyz-lab.com |
+| **abyz-lab** | https://abyz-lab.work |
 
 ---
 
