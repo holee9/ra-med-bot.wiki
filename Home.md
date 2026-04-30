@@ -30,6 +30,10 @@ No citation/audit check, no RA feature completion.
 
 ## 🗂️ Wiki 구조
 
+### [Regula One-Page Infographic](Regula-One-Page-Infographic)
+프로젝트 핵심 가치, 기능, 신뢰성 장치, 기술 기반을 한 장으로 요약한 인포그래픽
+
+
 ### [Project Philosophy](Project-Philosophy)
 프로젝트 장기 기억과 작업 시작 원칙
 - GitHub Issues = 작업 의도와 진행 이력
@@ -78,4 +82,4 @@ SPEC 문서 이력
 
 ---
 
-**최종 업데이트**: 2026-04-29
+**최종 업데이트**: 2026-04-30
