@@ -7,6 +7,7 @@ Regula 아키텍처 의사결정 기록입니다.
 | 번호 | 제목 | 상태 | 날짜 |
 |------|------|------|------|
 | [ADR-001](ADR-001-tech-stack.md) | Next.js 15 + Drizzle 기술 스택 선택 | 승인됨 | 2026-04-29 |
+| [ADR-002](ADR-002-roadmap-v2-internal-pivot.md) | Master Roadmap v2.0 — Internal-Only Pivot | 승인됨 | 2026-04-23 |
 
 ---
 
@@ -35,3 +36,11 @@ Regula 아키텍처 의사결정 기록입니다.
 ## 참고
 관련 링크
 ```
+
+---
+
+## 작성 기준
+
+- 오래 유지될 아키텍처 결정에만 ADR 작성
+- 기존 ADR을 수정하지 않고 새 ADR로 supersede
+- GitHub Issue와 연결 (`Closes #N` 또는 `Related: #N`)
