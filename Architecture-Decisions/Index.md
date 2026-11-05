@@ -9,6 +9,7 @@ Regula 아키텍처 의사결정 기록입니다.
 | [ADR-001](ADR-001-tech-stack.md) | Next.js 15 + Drizzle 기술 스택 선택 | 승인됨 | 2026-04-29 |
 | [ADR-002](ADR-002-roadmap-v2-internal-pivot.md) | Master Roadmap v2.0 — Internal-Only Pivot | 승인됨 | 2026-04-23 |
 | [ADR-003](ADR-003-rbac-ra-unification.md) | RBAC RA 역할 단일화 (ra-lead/ra-member/qa-lead → ra) | 승인됨 | 2026-10-27 |
+| [ADR-004](ADR-004-llm-wiki-knowledge-layer.md) | llm-wiki 지식 계층 ② 도입 + A안(pgvector 임베딩 캐시) 승격 | 승인됨 | 2026-11-05 |
 
 ---
 
